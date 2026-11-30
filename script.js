@@ -1,4 +1,4 @@
-const root = document.documentElement;
+﻿const root = document.documentElement;
 root.lang = 'id';
 document.querySelectorAll('a[href="assets/Muhamad_Fadhlurrahman_ATS_CV_Professional_Final.pdf"]').forEach((link) => {
   link.href = 'assets/Muhamad_Fadhlurrahman_CV.pdf';
@@ -33,7 +33,7 @@ if (homeLinks && !homeLinks.querySelector('a[href="about.html"]')) {
   const aboutLink = document.createElement('a');
   aboutLink.className = 'feature-link reveal';
   aboutLink.href = 'about.html';
-   aboutLink.innerHTML = '<span>Tentang saya</span><strong>Kenali saya <b>↗</b></strong>';
+   aboutLink.innerHTML = '<span>Tentang saya</span><strong>Kenali saya <b>â†—</b></strong>';
   homeLinks.insertBefore(aboutLink, homeLinks.firstElementChild);
 }
 if (homeLinks) {
@@ -128,7 +128,7 @@ if (githubSectionEyebrow) githubSectionEyebrow.textContent = 'Proyek saya';
 const githubEventsLabel = document.querySelector('#github-events + span');
 if (githubEventsLabel) githubEventsLabel.textContent = 'Kontribusi terbaru';
 const githubLink = document.querySelector('#github-activity .text-link');
-if (githubLink) githubLink.textContent = 'Buka GitHub ↗';
+if (githubLink) githubLink.textContent = 'Buka GitHub â†—';
 const githubStatus = document.querySelector('#github-status');
 if (githubStatus) githubStatus.textContent = 'Kontribusi GitHub saya selama 12 bulan terakhir.';
 const heroMetaCopy = document.querySelector('.hero-meta');
@@ -174,20 +174,20 @@ if (pageKey === 'about') {
   const experienceItems = document.querySelectorAll('.experience-item');
   const experienceHeading = document.querySelector('.experience-section h2');
      if (experienceHeading) experienceHeading.textContent = 'Pengalaman saya';
-  if (experienceItems[0]) experienceItems[0].innerHTML = '<div><span>2022 · 2 months</span><h3>IT Support Intern</h3><strong>PT Indofarma Tbk · Vocational School Internship</strong></div><ul><li>Assisted with LAN cable crimping and network installation.</li><li>Assisted with fiber optic cable installation.</li><li>Performed basic printer troubleshooting and resolved common printing issues.</li><li>Assisted with laptop hardware troubleshooting and basic technical issue handling.</li></ul>';
-  if (experienceItems[1]) experienceItems[1].innerHTML = '<div><span>2023 · 2 months</span><h3>Technical Support Intern</h3><strong>PT Madina Flash, Bintaro · Vocational School Internship</strong></div><ul><li>Recorded customer service data and reported smartphone and laptop issues using Microsoft Excel.</li><li>Entered and managed service information through the company\'s internal application.</li><li>Documented device damage and reported issues to support the technical inspection process.</li><li>Checked spare-part availability based on reported device issues.</li></ul>';
+  if (experienceItems[0]) experienceItems[0].innerHTML = '<div><span>2022 Â· 2 months</span><h3>IT Support Intern</h3><strong>PT Indofarma Tbk Â· Vocational School Internship</strong></div><ul><li>Assisted with LAN cable crimping and network installation.</li><li>Assisted with fiber optic cable installation.</li><li>Performed basic printer troubleshooting and resolved common printing issues.</li><li>Assisted with laptop hardware troubleshooting and basic technical issue handling.</li></ul>';
+  if (experienceItems[1]) experienceItems[1].innerHTML = '<div><span>2023 Â· 2 months</span><h3>Technical Support Intern</h3><strong>PT Madina Flash, Bintaro Â· Vocational School Internship</strong></div><ul><li>Recorded customer service data and reported smartphone and laptop issues using Microsoft Excel.</li><li>Entered and managed service information through the company\'s internal application.</li><li>Documented device damage and reported issues to support the technical inspection process.</li><li>Checked spare-part availability based on reported device issues.</li></ul>';
 }
 
 if (pageKey === 'about') {
   const conciseExperience = document.querySelectorAll('.experience-item');
-   if (conciseExperience[0]) conciseExperience[0].innerHTML = '<div><span>2022 · 2 bulan</span><h3>Magang dukungan TI</h3><strong>PT Indofarma Tbk · Praktik kerja lapangan</strong></div><ul><li>Mendukung pemasangan LAN, jaringan, dan serat optik.</li><li>Menangani kendala dasar printer dan perangkat keras laptop.</li></ul>';
-   if (conciseExperience[1]) conciseExperience[1].innerHTML = '<div><span>2023 · 2 bulan</span><h3>Magang dukungan teknis</h3><strong>PT Madina Flash, Bintaro · Praktik kerja lapangan</strong></div><ul><li>Mencatat masalah perangkat dan data layanan memakai Microsoft Excel serta aplikasi internal.</li><li>Mendokumentasikan kerusakan dan memeriksa ketersediaan suku cadang.</li></ul>';
+   if (conciseExperience[0]) conciseExperience[0].innerHTML = '<div><span>2022 Â· 2 bulan</span><h3>Magang dukungan TI</h3><strong>PT Indofarma Tbk Â· Praktik kerja lapangan</strong></div><ul><li>Mendukung pemasangan LAN, jaringan, dan serat optik.</li><li>Menangani kendala dasar printer dan perangkat keras laptop.</li></ul>';
+   if (conciseExperience[1]) conciseExperience[1].innerHTML = '<div><span>2023 Â· 2 bulan</span><h3>Magang dukungan teknis</h3><strong>PT Madina Flash, Bintaro Â· Praktik kerja lapangan</strong></div><ul><li>Mencatat masalah perangkat dan data layanan memakai Microsoft Excel serta aplikasi internal.</li><li>Mendokumentasikan kerusakan dan memeriksa ketersediaan suku cadang.</li></ul>';
 }
 
 const heroMeta = document.querySelector('.hero-meta');
 if (heroMeta) {
   const visitor = document.createElement('span');
-   visitor.innerHTML = 'Kunjungan situs <strong id="visitor-count">—</strong>';
+   visitor.innerHTML = 'Kunjungan situs <strong id="visitor-count">â€”</strong>';
   heroMeta.appendChild(visitor);
   const localKey = 'mufra-dev-visitor-count';
   const localCount = Number(localStorage.getItem(localKey) || 0) + 1;
@@ -232,7 +232,7 @@ if (recipeDownload) recipeDownload.href = 'https://drive.google.com/file/d/1ZYe_
 
 const modal = document.createElement('div');
 modal.className = 'certificate-modal';
-modal.innerHTML = '<div class="certificate-modal-content"><button class="certificate-close" type="button" aria-label="Close certificate">×</button><img alt="Certificate preview"><h3></h3><p></p></div>';
+modal.innerHTML = '<div class="certificate-modal-content"><button class="certificate-close" type="button" aria-label="Close certificate">Ã—</button><img alt="Certificate preview"><h3></h3><p></p></div>';
 document.body.appendChild(modal);
 document.querySelectorAll('.certificate-card').forEach((card) => {
   card.tabIndex = 0;
@@ -257,7 +257,7 @@ document.addEventListener('keydown', (event) => { if (event.key === 'Escape') cl
 
 const projectModal = document.createElement('div');
 projectModal.className = 'project-image-modal';
-projectModal.innerHTML = '<div class="project-image-modal-content"><button class="project-image-close" type="button" aria-label="Close project preview">×</button><img alt="Project preview"><h3></h3><p></p></div>';
+projectModal.innerHTML = '<div class="project-image-modal-content"><button class="project-image-close" type="button" aria-label="Close project preview">Ã—</button><img alt="Project preview"><h3></h3><p></p></div>';
 document.body.appendChild(projectModal);
 document.querySelectorAll('.project-thumb').forEach((thumb) => {
   thumb.tabIndex = 0;
@@ -294,3 +294,4 @@ if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
   document.querySelectorAll('a,button,.project-card,.certificate-card').forEach((item) => { item.addEventListener('mouseenter', () => ring.classList.add('is-hover')); item.addEventListener('mouseleave', () => ring.classList.remove('is-hover')); });
   document.querySelectorAll('.project-card,.certificate-card').forEach((card) => { card.addEventListener('pointermove', (event) => { const rect = card.getBoundingClientRect(); card.style.transform = `perspective(900px) rotateX(${((event.clientY - rect.top) / rect.height - .5) * -3}deg) rotateY(${((event.clientX - rect.left) / rect.width - .5) * 3}deg) translateY(-4px)`; }); card.addEventListener('pointerleave', () => { card.style.transform = ''; }); });
 }
+
