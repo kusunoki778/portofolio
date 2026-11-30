@@ -4,7 +4,7 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg-primary);color:var(--text-primary);font-family:var(--sans);line-height:1.6;transition:background .3s,color .3s}
 .container{width:min(1120px,calc(100% - 48px));margin-inline:auto}
-.navbar{height:76px;display:flex;align-items:center;justify-content:space-between;width:min(1120px,calc(100% - 48px));margin:auto;position:relative;z-index:5}
+.navbar{height:76px;display:flex;align-items:center;justify-content:space-between;width:100%;padding-inline:max(24px,calc((100% - 1120px)/2));margin:auto;position:relative;z-index:5}
 .wordmark{font-size:.9rem;font-weight:700;letter-spacing:-.03em;text-decoration:none;color:var(--text-primary)}
 nav{display:flex;gap:2rem}
 nav a{color:var(--text-secondary);font:500 .7rem var(--mono);text-decoration:none;text-transform:uppercase;transition:var(--transition)}
