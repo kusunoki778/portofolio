@@ -165,3 +165,4 @@ body{background:var(--bg-primary)}body::before{display:none}.hero-orb{width:420p
   .contact-page .contact-links a{grid-template-columns:86px minmax(0,1fr) 18px;gap:.7rem}
 }
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
+@media(max-width:780px){.mobile-menu{max-height:calc(100vh - 92px);overflow-y:auto}.mobile-menu a{white-space:normal;overflow-wrap:anywhere;line-height:1.35}}
