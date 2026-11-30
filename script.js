@@ -137,13 +137,7 @@ if (heroMetaCopy) {
   if (metaItems[1]) metaItems[1].textContent = 'Belajar lewat karya';
 }
 
-const certificateTranslations = {
-  'Belajar Membuat Aplikasi Web dengan React': 'Learning to Build Web Applications with React',
-  'Belajar Membuat Front-End Web untuk Pemula': 'Learning to Build Front-End Web for Beginners',
-  'Pemrograman Dart Dasar': 'Dart Fundamentals',
-  'Praktik Kerja Lapangan': 'Vocational Internship',
-  'Sertifikat kompetensi BONET': 'BONET Competency Certificate'
-};
+  const certificateTranslations = {};
 document.querySelectorAll('.certificate-card h3').forEach((title) => { if (certificateTranslations[title.textContent.trim()]) title.textContent = certificateTranslations[title.textContent.trim()]; });
 const githubMark = document.querySelector('.github-mark');
 if (githubMark) githubMark.innerHTML = '<span>GH</span>';
@@ -187,7 +181,7 @@ if (pageKey === 'about') {
 const heroMeta = document.querySelector('.hero-meta');
 if (heroMeta) {
   const visitor = document.createElement('span');
-   visitor.innerHTML = 'Kunjungan situs <strong id="visitor-count">â€”</strong>';
+   visitor.innerHTML = 'Kunjungan situs <strong id="visitor-count">-</strong>';
   heroMeta.appendChild(visitor);
   const localKey = 'mufra-dev-visitor-count';
   const localCount = Number(localStorage.getItem(localKey) || 0) + 1;
@@ -232,7 +226,7 @@ if (recipeDownload) recipeDownload.href = 'https://drive.google.com/file/d/1ZYe_
 
 const modal = document.createElement('div');
 modal.className = 'certificate-modal';
-modal.innerHTML = '<div class="certificate-modal-content"><button class="certificate-close" type="button" aria-label="Close certificate">Ã—</button><img alt="Certificate preview"><h3></h3><p></p></div>';
+modal.innerHTML = '<div class="certificate-modal-content"><button class="certificate-close" type="button" aria-label="Tutup sertifikat">X</button><img alt="Pratinjau sertifikat"><h3></h3><p></p></div>';
 document.body.appendChild(modal);
 document.querySelectorAll('.certificate-card').forEach((card) => {
   card.tabIndex = 0;
@@ -257,7 +251,7 @@ document.addEventListener('keydown', (event) => { if (event.key === 'Escape') cl
 
 const projectModal = document.createElement('div');
 projectModal.className = 'project-image-modal';
-projectModal.innerHTML = '<div class="project-image-modal-content"><button class="project-image-close" type="button" aria-label="Close project preview">Ã—</button><img alt="Project preview"><h3></h3><p></p></div>';
+projectModal.innerHTML = '<div class="project-image-modal-content"><button class="project-image-close" type="button" aria-label="Tutup pratinjau proyek">X</button><img alt="Pratinjau proyek"><h3></h3><p></p></div>';
 document.body.appendChild(projectModal);
 document.querySelectorAll('.project-thumb').forEach((thumb) => {
   thumb.tabIndex = 0;
