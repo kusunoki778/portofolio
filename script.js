@@ -1,5 +1,5 @@
 const root = document.documentElement;
-root.lang = 'en';
+root.lang = 'id';
 document.querySelectorAll('a[href="assets/Muhamad_Fadhlurrahman_ATS_CV_Professional_Final.pdf"]').forEach((link) => {
   link.href = 'assets/Muhamad_Fadhlurrahman_CV.pdf';
 });
@@ -20,7 +20,7 @@ if (!document.querySelector('link[rel="icon"]')) {
 document.querySelectorAll('.wordmark').forEach((brand) => { brand.innerHTML = '<strong>MF</strong><span>mufra.dev</span>'; });
 document.querySelectorAll('.desktop-nav,.mobile-menu').forEach((nav) => {
   if (!nav.querySelector('a[href="about.html"]')) {
-    const link = document.createElement('a'); link.href = 'about.html'; link.textContent = 'About';
+     const link = document.createElement('a'); link.href = 'about.html'; link.textContent = 'Tentang saya';
     nav.insertBefore(link, nav.querySelector('a[href="contact.html"]'));
   }
   ['index.html', 'about.html', 'certificates.html', 'projects.html', 'contact.html'].forEach((href) => {
@@ -33,21 +33,21 @@ if (homeLinks && !homeLinks.querySelector('a[href="about.html"]')) {
   const aboutLink = document.createElement('a');
   aboutLink.className = 'feature-link reveal';
   aboutLink.href = 'about.html';
-  aboutLink.innerHTML = '<span>About</span><strong>More about me <b>↗</b></strong>';
+   aboutLink.innerHTML = '<span>Tentang saya</span><strong>Kenali saya <b>↗</b></strong>';
   homeLinks.insertBefore(aboutLink, homeLinks.firstElementChild);
 }
 if (homeLinks) {
   const orderedLinks = [
-    ['about.html', 'About'],
-    ['certificates.html', 'Learning'],
-    ['projects.html', 'Building'],
-    ['contact.html', 'Connect']
+    ['about.html', 'Tentang saya'],
+    ['certificates.html', 'Sertifikat'],
+    ['projects.html', 'Proyek'],
+    ['contact.html', 'Kontak']
   ];
   orderedLinks.forEach(([href, label]) => { const link = homeLinks.querySelector(`a[href="${href}"]`); if (link) link.querySelector('span').textContent = label; });
 }
 const themeButton = document.querySelector('.theme-switch');
-document.querySelectorAll('.theme-switch').forEach((button) => { button.setAttribute('aria-label', 'Toggle theme'); button.title = 'Toggle theme'; });
-document.querySelectorAll('.menu-toggle').forEach((button) => button.setAttribute('aria-label', 'Open navigation menu'));
+document.querySelectorAll('.theme-switch').forEach((button) => { button.setAttribute('aria-label', 'Ganti tema'); button.title = 'Ganti tema'; });
+document.querySelectorAll('.menu-toggle').forEach((button) => button.setAttribute('aria-label', 'Buka menu navigasi'));
 document.querySelector('#activity-chart')?.setAttribute('aria-label', 'GitHub activity by month');
 root.dataset.theme = localStorage.getItem('portfolio-theme') || 'light';
 
@@ -76,13 +76,13 @@ mobileMenu?.querySelectorAll('a').forEach((link) => link.addEventListener('click
 }));
 
 const pageCopy = {
-  about: ['About Me', 'I’m a D4 Software Engineering student at Politeknik Negeri Indramayu. I’m interested in web and mobile development, frontend work, and practical IT support.'],
-  certificates: ['What I’ve<br><em>been learning.</em>', 'These certificates cover topics I\'ve studied, including web development, programming, data science, and system administration.'],
-  projects: ['Projects I\'ve<br><em>Worked On</em>', 'These are web and mobile projects I\'ve worked on through coursework and personal practice.'],
-  contact: ['Get in Touch', 'Feel free to contact me about internship opportunities, collaborations, or my projects.']
+  about: ['Tentang saya', 'Saya mahasiswa D4 Rekayasa Perangkat Lunak di Politeknik Negeri Indramayu. Saya tertarik pada pengembangan web dan mobile, frontend, serta dukungan teknologi informasi.'],
+  certificates: ['Yang saya<br><em>pelajari.</em>', 'Sertifikat ini mencakup pengembangan web, pemrograman, data, dan administrasi sistem.'],
+  projects: ['Proyek yang<br><em>saya kerjakan.</em>', 'Kumpulan proyek web dan mobile yang saya kerjakan melalui tugas kuliah dan latihan mandiri.'],
+  contact: ['Hubungi saya', 'Hubungi saya untuk peluang magang, kolaborasi, atau diskusi proyek.']
 };
 const pageKey = document.body.dataset.page;
-const pageNumbers = { about: 'About me', certificates: 'Certificates', projects: 'Projects', contact: 'Contact' };
+const pageNumbers = { about: 'Tentang saya', certificates: 'Sertifikat', projects: 'Proyek', contact: 'Kontak' };
 const pageEyebrow = document.querySelector('.page-hero .eyebrow');
 if (pageEyebrow && pageNumbers[pageKey]) pageEyebrow.textContent = pageNumbers[pageKey];
 if (pageCopy[pageKey]) {
@@ -92,49 +92,49 @@ if (pageCopy[pageKey]) {
   if (description) description.textContent = pageCopy[pageKey][1];
 }
 const homeLead = document.querySelector('.intro-strip .lead');
-if (homeLead) homeLead.textContent = 'Most of my learning comes from building web and mobile projects.';
+if (homeLead) homeLead.textContent = 'Sebagian besar pembelajaran saya berasal dari membuat proyek web dan mobile.';
 const heroCopy = document.querySelector('.hero-copy');
 const heroEyebrow = document.querySelector('.hero .eyebrow');
-if (heroEyebrow) heroEyebrow.textContent = 'Software engineering student';
+if (heroEyebrow) heroEyebrow.textContent = 'Mahasiswa rekayasa perangkat lunak';
 const heroHeading = document.querySelector('.hero h1');
-if (heroHeading) heroHeading.innerHTML = 'I build software<br><strong>that solves real problems.</strong>';
-if (heroCopy) heroCopy.textContent = "I'm Muhamad Fadhlurrahman, a D4 Software Engineering student based in Bekasi. I enjoy building web and mobile applications, learning new technologies, and improving how people interact with digital products.";
+if (heroHeading) heroHeading.innerHTML = 'Halo, saya<br><strong>Muhamad Fadhlurrahman.</strong>';
+if (heroCopy) heroCopy.textContent = 'Saya Muhamad Fadhlurrahman, mahasiswa D4 Rekayasa Perangkat Lunak yang tinggal di Bekasi. Saya senang membuat aplikasi web dan mobile, mempelajari teknologi baru, serta memperbaiki cara orang berinteraksi dengan produk digital.';
 const heroRoleCopy = document.querySelector('.hero-role');
 if (heroRoleCopy && heroRoleCopy.firstChild) heroRoleCopy.firstChild.textContent = '';
 const githubEyebrow = document.querySelector('#github-activity .eyebrow');
-if (githubEyebrow) githubEyebrow.textContent = 'What I’ve been working on';
+if (githubEyebrow) githubEyebrow.textContent = 'Yang sedang saya kerjakan';
 const githubHeading = document.querySelector('#github-activity h2');
-if (githubHeading) githubHeading.innerHTML = 'Projects and code<br><em>on GitHub.</em>';
+if (githubHeading) githubHeading.innerHTML = 'Proyek dan kode<br><em>di GitHub.</em>';
 if (pageKey === 'contact') {
   const contactEyebrow = document.querySelector('.contact-copy .eyebrow');
   const contactHeading = document.querySelector('.contact-copy h1');
   const contactDescription = document.querySelector('.contact-copy > p:last-child');
-  if (contactEyebrow) contactEyebrow.textContent = 'Get in touch';
-  if (contactHeading) contactHeading.textContent = 'Get in Touch';
-  if (contactDescription) contactDescription.textContent = 'Feel free to contact me about internship opportunities, collaborations, or my projects.';
+   if (contactEyebrow) contactEyebrow.textContent = 'Hubungi saya';
+   if (contactHeading) contactHeading.textContent = 'Mari terhubung.';
+   if (contactDescription) contactDescription.textContent = 'Hubungi saya untuk peluang magang, kolaborasi, atau diskusi proyek.';
   const contactLabels = document.querySelectorAll('.contact-links span');
   const contactValues = document.querySelectorAll('.contact-links strong');
-  if (contactLabels[0]) contactLabels[0].textContent = 'Email me';
-  if (contactLabels[1]) contactLabels[1].textContent = 'GitHub profile';
-  if (contactLabels[2]) contactLabels[2].textContent = 'Curriculum Vitae';
-  if (contactValues[2]) contactValues[2].textContent = 'View Curriculum Vitae';
+   if (contactLabels[0]) contactLabels[0].textContent = 'Surel';
+   if (contactLabels[1]) contactLabels[1].textContent = 'Profil GitHub';
+   if (contactLabels[2]) contactLabels[2].textContent = 'Daftar riwayat hidup';
+   if (contactValues[2]) contactValues[2].textContent = 'Lihat daftar riwayat hidup';
 }
 const availability = document.querySelector('.availability');
-if (availability) availability.lastChild.textContent = 'Open to software development internships';
+if (availability) availability.lastChild.textContent = 'Terbuka untuk peluang magang pengembangan perangkat lunak';
 const introEyebrow = document.querySelector('.intro-strip .eyebrow');
-if (introEyebrow) introEyebrow.textContent = 'How I learn and build';
+if (introEyebrow) introEyebrow.textContent = 'Cara saya belajar dan berkarya';
 const githubSectionEyebrow = document.querySelector('#github-activity .eyebrow');
-if (githubSectionEyebrow) githubSectionEyebrow.textContent = 'My projects';
+if (githubSectionEyebrow) githubSectionEyebrow.textContent = 'Proyek saya';
 const githubEventsLabel = document.querySelector('#github-events + span');
-if (githubEventsLabel) githubEventsLabel.textContent = 'Recent contributions';
+if (githubEventsLabel) githubEventsLabel.textContent = 'Kontribusi terbaru';
 const githubLink = document.querySelector('#github-activity .text-link');
-if (githubLink) githubLink.textContent = 'View GitHub ↗';
+if (githubLink) githubLink.textContent = 'Buka GitHub ↗';
 const githubStatus = document.querySelector('#github-status');
-if (githubStatus) githubStatus.textContent = 'My GitHub contributions over the past 12 months.';
+if (githubStatus) githubStatus.textContent = 'Kontribusi GitHub saya selama 12 bulan terakhir.';
 const heroMetaCopy = document.querySelector('.hero-meta');
 if (heroMetaCopy) {
   const metaItems = heroMetaCopy.querySelectorAll('span');
-  if (metaItems[1]) metaItems[1].textContent = 'Learning by building';
+  if (metaItems[1]) metaItems[1].textContent = 'Belajar lewat karya';
 }
 
 const certificateTranslations = {
@@ -149,13 +149,13 @@ const githubMark = document.querySelector('.github-mark');
 if (githubMark) githubMark.innerHTML = '<span>GH</span>';
 if (pageKey === 'about') {
   const toolsHeading = document.querySelector('.about-block h2');
-  if (toolsHeading) toolsHeading.textContent = 'Technologies I’ve used';
+   if (toolsHeading) toolsHeading.textContent = 'Teknologi yang saya gunakan';
   const technologyRows = [
-    ['Languages', [['PHP', 'devicon-php-plain'], ['JavaScript', 'devicon-javascript-plain'], ['Python', 'devicon-python-plain'], ['Java', 'devicon-java-plain'], ['C++', 'devicon-cplusplus-plain'], ['Dart', 'devicon-dart-plain'], ['HTML', 'devicon-html5-plain'], ['CSS', 'devicon-css3-plain']]],
-    ['Frameworks', [['Laravel', 'devicon-laravel-plain'], ['React', 'devicon-react-original'], ['Flutter', 'devicon-flutter-plain']]],
+    ['Bahasa pemrograman', [['PHP', 'devicon-php-plain'], ['JavaScript', 'devicon-javascript-plain'], ['Python', 'devicon-python-plain'], ['Java', 'devicon-java-plain'], ['C++', 'devicon-cplusplus-plain'], ['Dart', 'devicon-dart-plain'], ['HTML', 'devicon-html5-plain'], ['CSS', 'devicon-css3-plain']]],
+    ['Kerangka kerja', [['Laravel', 'devicon-laravel-plain'], ['React', 'devicon-react-original'], ['Flutter', 'devicon-flutter-plain']]],
     ['Database', [['SQLite', 'devicon-sqlite-plain'], ['MySQL', 'devicon-mysql-plain']]],
-    ['Tools', [['Git', 'devicon-git-plain'], ['GitHub', 'devicon-github-original'], ['Postman', 'devicon-postman-plain'], ['VS Code', 'devicon-vscode-plain'], ['Figma', 'devicon-figma-plain'], ['phpMyAdmin', 'simple-icon:phpmyadmin'], ['OWASP ZAP', 'zap-icon']]],
-    ['Systems & Networking', [['Linux', 'devicon-linux-plain'], ['Debian', 'devicon-debian-plain'], ['Ubuntu', 'devicon-ubuntu-plain'], ['Cisco', 'simple-icon:cisco'], ['MikroTik Router', 'simple-icon:mikrotik']]]
+    ['Perangkat kerja', [['Git', 'devicon-git-plain'], ['GitHub', 'devicon-github-original'], ['Postman', 'devicon-postman-plain'], ['VS Code', 'devicon-vscode-plain'], ['Figma', 'devicon-figma-plain'], ['phpMyAdmin', 'simple-icon:phpmyadmin'], ['OWASP ZAP', 'zap-icon']]],
+    ['Sistem dan jaringan', [['Linux', 'devicon-linux-plain'], ['Debian', 'devicon-debian-plain'], ['Ubuntu', 'devicon-ubuntu-plain'], ['Cisco', 'simple-icon:cisco'], ['MikroTik Router', 'simple-icon:mikrotik']]]
   ];
   document.querySelectorAll('.about-grid .skill-list > div').forEach((row, index) => {
     const [label, items] = technologyRows[index] || [];
@@ -173,21 +173,21 @@ if (pageKey === 'about') {
   });
   const experienceItems = document.querySelectorAll('.experience-item');
   const experienceHeading = document.querySelector('.experience-section h2');
-  if (experienceHeading) experienceHeading.textContent = 'Experience so far';
+     if (experienceHeading) experienceHeading.textContent = 'Pengalaman saya';
   if (experienceItems[0]) experienceItems[0].innerHTML = '<div><span>2022 · 2 months</span><h3>IT Support Intern</h3><strong>PT Indofarma Tbk · Vocational School Internship</strong></div><ul><li>Assisted with LAN cable crimping and network installation.</li><li>Assisted with fiber optic cable installation.</li><li>Performed basic printer troubleshooting and resolved common printing issues.</li><li>Assisted with laptop hardware troubleshooting and basic technical issue handling.</li></ul>';
   if (experienceItems[1]) experienceItems[1].innerHTML = '<div><span>2023 · 2 months</span><h3>Technical Support Intern</h3><strong>PT Madina Flash, Bintaro · Vocational School Internship</strong></div><ul><li>Recorded customer service data and reported smartphone and laptop issues using Microsoft Excel.</li><li>Entered and managed service information through the company\'s internal application.</li><li>Documented device damage and reported issues to support the technical inspection process.</li><li>Checked spare-part availability based on reported device issues.</li></ul>';
 }
 
 if (pageKey === 'about') {
   const conciseExperience = document.querySelectorAll('.experience-item');
-  if (conciseExperience[0]) conciseExperience[0].innerHTML = '<div><span>2022 · 2 months</span><h3>IT Support Intern</h3><strong>PT Indofarma Tbk · Vocational School Internship</strong></div><ul><li>Supported LAN, network, and fiber optic installation.</li><li>Handled basic printer and laptop hardware troubleshooting.</li></ul>';
-  if (conciseExperience[1]) conciseExperience[1].innerHTML = '<div><span>2023 · 2 months</span><h3>Technical Support Intern</h3><strong>PT Madina Flash, Bintaro · Vocational School Internship</strong></div><ul><li>Recorded device issues and service data using Microsoft Excel and the internal application.</li><li>Documented damage reports and checked spare-part availability.</li></ul>';
+   if (conciseExperience[0]) conciseExperience[0].innerHTML = '<div><span>2022 · 2 bulan</span><h3>Magang dukungan TI</h3><strong>PT Indofarma Tbk · Praktik kerja lapangan</strong></div><ul><li>Mendukung pemasangan LAN, jaringan, dan serat optik.</li><li>Menangani kendala dasar printer dan perangkat keras laptop.</li></ul>';
+   if (conciseExperience[1]) conciseExperience[1].innerHTML = '<div><span>2023 · 2 bulan</span><h3>Magang dukungan teknis</h3><strong>PT Madina Flash, Bintaro · Praktik kerja lapangan</strong></div><ul><li>Mencatat masalah perangkat dan data layanan memakai Microsoft Excel serta aplikasi internal.</li><li>Mendokumentasikan kerusakan dan memeriksa ketersediaan suku cadang.</li></ul>';
 }
 
 const heroMeta = document.querySelector('.hero-meta');
 if (heroMeta) {
   const visitor = document.createElement('span');
-  visitor.innerHTML = 'Website visits <strong id="visitor-count">—</strong>';
+   visitor.innerHTML = 'Kunjungan situs <strong id="visitor-count">—</strong>';
   heroMeta.appendChild(visitor);
   const localKey = 'mufra-dev-visitor-count';
   const localCount = Number(localStorage.getItem(localKey) || 0) + 1;
@@ -197,7 +197,7 @@ if (heroMeta) {
   fetch('https://api.counterapi.dev/v1/mufra-dev/visits/up').then((response) => response.ok ? response.json() : Promise.reject()).then((data) => { if (data.count) countTarget.textContent = Number(data.count).toLocaleString('en-US'); }).catch(() => {});
 }
 
-const roles = ['Software Engineer', 'Frontend Developer', 'Web Developer', 'Backend Developer', 'Mobile App Developer', 'Full-Stack Developer', 'SQL Developer', 'IT Support Specialist'];
+  const roles = ['Mahasiswa rekayasa perangkat lunak', 'Pengembang frontend', 'Pengembang web', 'Pengembang backend', 'Pengembang aplikasi mobile', 'Pengembang full-stack', 'Pengembang SQL', 'Spesialis dukungan TI'];
 const roleTarget = document.querySelector('#role-rotator');
 document.querySelector('.typing-caret')?.remove();
 if (roleTarget && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
