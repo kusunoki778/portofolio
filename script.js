@@ -33,7 +33,7 @@ if (homeLinks && !homeLinks.querySelector('a[href="about.html"]')) {
   const aboutLink = document.createElement('a');
   aboutLink.className = 'feature-link reveal';
   aboutLink.href = 'about.html';
-   aboutLink.innerHTML = '<span>Tentang saya</span><strong>Kenali saya <b>â†—</b></strong>';
+     aboutLink.innerHTML = '<span>Tentang saya</span><strong>Kenali saya <b>↗</b></strong>';
   homeLinks.insertBefore(aboutLink, homeLinks.firstElementChild);
 }
 if (homeLinks) {
@@ -128,7 +128,7 @@ if (githubSectionEyebrow) githubSectionEyebrow.textContent = 'Proyek saya';
 const githubEventsLabel = document.querySelector('#github-events + span');
 if (githubEventsLabel) githubEventsLabel.textContent = 'Kontribusi terbaru';
 const githubLink = document.querySelector('#github-activity .text-link');
-if (githubLink) githubLink.textContent = 'Buka GitHub â†—';
+if (githubLink) githubLink.textContent = 'Buka GitHub ↗';
 const githubStatus = document.querySelector('#github-status');
 if (githubStatus) githubStatus.textContent = 'Kontribusi GitHub saya selama 12 bulan terakhir.';
 const heroMetaCopy = document.querySelector('.hero-meta');
@@ -180,8 +180,8 @@ if (pageKey === 'about') {
 
 if (pageKey === 'about') {
   const conciseExperience = document.querySelectorAll('.experience-item');
-   if (conciseExperience[0]) conciseExperience[0].innerHTML = '<div><span>2022 Â· 2 bulan</span><h3>Magang dukungan TI</h3><strong>PT Indofarma Tbk Â· Praktik kerja lapangan</strong></div><ul><li>Mendukung pemasangan LAN, jaringan, dan serat optik.</li><li>Menangani kendala dasar printer dan perangkat keras laptop.</li></ul>';
-   if (conciseExperience[1]) conciseExperience[1].innerHTML = '<div><span>2023 Â· 2 bulan</span><h3>Magang dukungan teknis</h3><strong>PT Madina Flash, Bintaro Â· Praktik kerja lapangan</strong></div><ul><li>Mencatat masalah perangkat dan data layanan memakai Microsoft Excel serta aplikasi internal.</li><li>Mendokumentasikan kerusakan dan memeriksa ketersediaan suku cadang.</li></ul>';
+   if (conciseExperience[0]) conciseExperience[0].innerHTML = '<div><span>2022 · 2 bulan</span><h3>Magang dukungan TI</h3><strong>PT Indofarma Tbk · Praktik kerja lapangan</strong></div><ul><li>Mendukung pemasangan LAN, jaringan, dan serat optik.</li><li>Menangani kendala dasar printer dan perangkat keras laptop.</li></ul>';
+   if (conciseExperience[1]) conciseExperience[1].innerHTML = '<div><span>2023 · 2 bulan</span><h3>Magang dukungan teknis</h3><strong>PT Madina Flash, Bintaro · Praktik kerja lapangan</strong></div><ul><li>Mencatat masalah perangkat dan data layanan memakai Microsoft Excel serta aplikasi internal.</li><li>Mendokumentasikan kerusakan dan memeriksa ketersediaan suku cadang.</li></ul>';
 }
 
 const heroMeta = document.querySelector('.hero-meta');
