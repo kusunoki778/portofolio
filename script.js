@@ -134,7 +134,7 @@ if (githubStatus) githubStatus.textContent = 'Kontribusi GitHub saya selama 12 b
 const heroMetaCopy = document.querySelector('.hero-meta');
 if (heroMetaCopy) {
   const metaItems = heroMetaCopy.querySelectorAll('span');
-  if (metaItems[1]) metaItems[1].textContent = 'Belajar lewat karya';
+  if (metaItems[1]) metaItems[1].remove();
 }
 
   const certificateTranslations = {};
