@@ -33,7 +33,7 @@ if (homeLinks && !homeLinks.querySelector('a[href="about.html"]')) {
   const aboutLink = document.createElement('a');
   aboutLink.className = 'feature-link reveal';
   aboutLink.href = 'about.html';
-     aboutLink.innerHTML = '<span>Tentang saya</span><strong>Kenali saya <b>↗</b></strong>';
+     aboutLink.innerHTML = '<span>Tentang saya</span><strong>Kenali saya <b>-&gt;</b></strong>';
   homeLinks.insertBefore(aboutLink, homeLinks.firstElementChild);
 }
 if (homeLinks) {
@@ -44,6 +44,7 @@ if (homeLinks) {
     ['contact.html', 'Kontak']
   ];
   orderedLinks.forEach(([href, label]) => { const link = homeLinks.querySelector(`a[href="${href}"]`); if (link) link.querySelector('span').textContent = label; });
+  homeLinks.querySelectorAll('b').forEach((arrow) => { arrow.textContent = '->'; });
 }
 const themeButton = document.querySelector('.theme-switch');
 document.querySelectorAll('.theme-switch').forEach((button) => { button.setAttribute('aria-label', 'Ganti tema'); button.title = 'Ganti tema'; });
@@ -128,7 +129,7 @@ if (githubSectionEyebrow) githubSectionEyebrow.textContent = 'Proyek saya';
 const githubEventsLabel = document.querySelector('#github-events + span');
 if (githubEventsLabel) githubEventsLabel.textContent = 'Kontribusi terbaru';
 const githubLink = document.querySelector('#github-activity .text-link');
-if (githubLink) githubLink.textContent = 'Buka GitHub ↗';
+if (githubLink) githubLink.textContent = 'Buka GitHub ->';
 const githubStatus = document.querySelector('#github-status');
 if (githubStatus) githubStatus.textContent = 'Kontribusi GitHub saya selama 12 bulan terakhir.';
 const heroMetaCopy = document.querySelector('.hero-meta');
