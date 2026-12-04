@@ -1,5 +1,5 @@
 ﻿const githubUser = 'kusunoki778';
-const githubRepositories = ['my_Cooking_tubespm', 'rt-management-system', 'livora', 'webcmsadmintmii'];
+const githubRepositories = ['my_Cooking_tubespm', 'rt-management-system', 'sistemdaurulangsampahweb', 'webcmsadmintmii'];
 const githubPublicRepoFallback = 8;
 const chart = document.querySelector('#activity-chart');
 
