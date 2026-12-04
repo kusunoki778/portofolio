@@ -142,11 +142,6 @@ document.querySelectorAll('.tab').forEach((tab) => tab.addEventListener('click',
 
 const defaultProjectFilter = document.querySelector('.tab.active')?.dataset.filter;
 if (defaultProjectFilter) document.querySelectorAll('.project-card').forEach((card) => card.classList.toggle('hidden', card.dataset.category !== defaultProjectFilter));
-const livoraCard = [...document.querySelectorAll('.project-card')].find((card) => card.querySelector('h3')?.textContent.trim() === 'Livora');
-const livoraDescription = livoraCard?.querySelector('.project-content > div > p:not(.project-type)');
-if (livoraDescription && !livoraDescription.textContent.includes('Demo login')) {
-  livoraDescription.textContent += ' Demo login: username lepi, password 123.';
-}
 
 const recipeDownload = document.querySelector('[aria-label="Download MyResep"]');
 if (recipeDownload) recipeDownload.href = 'https://drive.google.com/file/d/1ZYe_dC5_ygw-JUF-hFlhdtZCowG7Csk-/view?usp=sharing';
