@@ -76,70 +76,7 @@ mobileMenu?.querySelectorAll('a').forEach((link) => link.addEventListener('click
   menuToggle?.setAttribute('aria-expanded', 'false');
 }));
 
-const pageCopy = {
-  about: ['Tentang saya', 'Saya mahasiswa D4 Rekayasa Perangkat Lunak di Politeknik Negeri Indramayu. Saya tertarik pada pengembangan web dan mobile, frontend, serta dukungan teknologi informasi.'],
-  certificates: ['Yang saya<br><em>pelajari.</em>', 'Sertifikat ini mencakup pengembangan web, pemrograman, data, dan administrasi sistem.'],
-  projects: ['Proyek yang<br><em>saya kerjakan.</em>', 'Kumpulan proyek web dan mobile yang saya kerjakan melalui tugas kuliah dan latihan mandiri.'],
-  contact: ['Hubungi saya', 'Hubungi saya untuk peluang magang, kolaborasi, atau diskusi proyek.']
-};
 const pageKey = document.body.dataset.page;
-const pageNumbers = { about: 'Tentang saya', certificates: 'Sertifikat', projects: 'Proyek', contact: 'Kontak' };
-const pageEyebrow = document.querySelector('.page-hero .eyebrow');
-if (pageEyebrow && pageNumbers[pageKey]) pageEyebrow.textContent = pageNumbers[pageKey];
-if (pageCopy[pageKey]) {
-  const heading = document.querySelector('.page-hero h1');
-  const description = document.querySelector('.page-hero > p:last-child');
-  if (heading) heading.innerHTML = `${pageCopy[pageKey][0]}`;
-  if (description) description.textContent = pageCopy[pageKey][1];
-}
-const homeLead = document.querySelector('.intro-strip .lead');
-if (homeLead) homeLead.textContent = 'Sebagian besar pembelajaran saya berasal dari membuat proyek web dan mobile.';
-const heroCopy = document.querySelector('.hero-copy');
-const heroEyebrow = document.querySelector('.hero .eyebrow');
-if (heroEyebrow) heroEyebrow.textContent = 'Mahasiswa rekayasa perangkat lunak';
-const heroHeading = document.querySelector('.hero h1');
-if (heroHeading) heroHeading.innerHTML = 'Halo, saya<br><strong>Muhamad Fadhlurrahman.</strong>';
-if (heroCopy) heroCopy.textContent = 'Saya Muhamad Fadhlurrahman, mahasiswa D4 Rekayasa Perangkat Lunak yang tinggal di Bekasi. Saya senang membuat aplikasi web dan mobile, mempelajari teknologi baru, serta memperbaiki cara orang berinteraksi dengan produk digital.';
-const heroRoleCopy = document.querySelector('.hero-role');
-if (heroRoleCopy && heroRoleCopy.firstChild) heroRoleCopy.firstChild.textContent = '';
-const githubEyebrow = document.querySelector('#github-activity .eyebrow');
-if (githubEyebrow) githubEyebrow.textContent = 'Yang sedang saya kerjakan';
-const githubHeading = document.querySelector('#github-activity h2');
-if (githubHeading) githubHeading.innerHTML = 'Proyek dan kode<br><em>di GitHub.</em>';
-if (pageKey === 'contact') {
-  const contactEyebrow = document.querySelector('.contact-copy .eyebrow');
-  const contactHeading = document.querySelector('.contact-copy h1');
-  const contactDescription = document.querySelector('.contact-copy > p:last-child');
-   if (contactEyebrow) contactEyebrow.textContent = 'Hubungi saya';
-   if (contactHeading) contactHeading.textContent = 'Mari terhubung.';
-   if (contactDescription) contactDescription.textContent = 'Hubungi saya untuk peluang magang, kolaborasi, atau diskusi proyek.';
-  const contactLabels = document.querySelectorAll('.contact-links span');
-  const contactValues = document.querySelectorAll('.contact-links strong');
-   if (contactLabels[0]) contactLabels[0].textContent = 'Surel';
-   if (contactLabels[1]) contactLabels[1].textContent = 'Profil GitHub';
-   if (contactLabels[2]) contactLabels[2].textContent = 'Daftar riwayat hidup';
-   if (contactValues[2]) contactValues[2].textContent = 'Lihat daftar riwayat hidup';
-}
-const availability = document.querySelector('.availability');
-if (availability) availability.lastChild.textContent = 'Terbuka untuk peluang magang pengembangan perangkat lunak';
-const introEyebrow = document.querySelector('.intro-strip .eyebrow');
-if (introEyebrow) introEyebrow.textContent = 'Cara saya belajar dan berkarya';
-const githubSectionEyebrow = document.querySelector('#github-activity .eyebrow');
-if (githubSectionEyebrow) githubSectionEyebrow.textContent = 'Proyek saya';
-const githubEventsLabel = document.querySelector('#github-events + span');
-if (githubEventsLabel) githubEventsLabel.textContent = 'Kontribusi terbaru';
-const githubLink = document.querySelector('#github-activity .text-link');
-if (githubLink) githubLink.textContent = 'Buka GitHub ->';
-const githubStatus = document.querySelector('#github-status');
-if (githubStatus) githubStatus.textContent = 'Kontribusi GitHub saya selama 12 bulan terakhir.';
-const heroMetaCopy = document.querySelector('.hero-meta');
-if (heroMetaCopy) {
-  const metaItems = heroMetaCopy.querySelectorAll('span');
-  if (metaItems[1]) metaItems[1].remove();
-}
-
-  const certificateTranslations = {};
-document.querySelectorAll('.certificate-card h3').forEach((title) => { if (certificateTranslations[title.textContent.trim()]) title.textContent = certificateTranslations[title.textContent.trim()]; });
 const githubMark = document.querySelector('.github-mark');
 if (githubMark) githubMark.innerHTML = '<span>GH</span>';
 if (pageKey === 'about') {
@@ -166,17 +103,6 @@ if (pageKey === 'about') {
       return `<span class="skill-item"><i class="${icon}" aria-hidden="true"></i>${name}</span>`;
     }).join('');
   });
-  const experienceItems = document.querySelectorAll('.experience-item');
-  const experienceHeading = document.querySelector('.experience-section h2');
-     if (experienceHeading) experienceHeading.textContent = 'Pengalaman saya';
-  if (experienceItems[0]) experienceItems[0].innerHTML = '<div><span>2022 Â· 2 months</span><h3>IT Support Intern</h3><strong>PT Indofarma Tbk Â· Vocational School Internship</strong></div><ul><li>Assisted with LAN cable crimping and network installation.</li><li>Assisted with fiber optic cable installation.</li><li>Performed basic printer troubleshooting and resolved common printing issues.</li><li>Assisted with laptop hardware troubleshooting and basic technical issue handling.</li></ul>';
-  if (experienceItems[1]) experienceItems[1].innerHTML = '<div><span>2023 Â· 2 months</span><h3>Technical Support Intern</h3><strong>PT Madina Flash, Bintaro Â· Vocational School Internship</strong></div><ul><li>Recorded customer service data and reported smartphone and laptop issues using Microsoft Excel.</li><li>Entered and managed service information through the company\'s internal application.</li><li>Documented device damage and reported issues to support the technical inspection process.</li><li>Checked spare-part availability based on reported device issues.</li></ul>';
-}
-
-if (pageKey === 'about') {
-  const conciseExperience = document.querySelectorAll('.experience-item');
-   if (conciseExperience[0]) conciseExperience[0].innerHTML = '<div><span>2022 · 2 bulan</span><h3>Magang dukungan TI</h3><strong>PT Indofarma Tbk · Praktik kerja lapangan</strong></div><ul><li>Mendukung pemasangan LAN, jaringan, dan serat optik.</li><li>Menangani kendala dasar printer dan perangkat keras laptop.</li></ul>';
-   if (conciseExperience[1]) conciseExperience[1].innerHTML = '<div><span>2023 · 2 bulan</span><h3>Magang dukungan teknis</h3><strong>PT Madina Flash, Bintaro · Praktik kerja lapangan</strong></div><ul><li>Mencatat masalah perangkat dan data layanan memakai Microsoft Excel serta aplikasi internal.</li><li>Mendokumentasikan kerusakan dan memeriksa ketersediaan suku cadang.</li></ul>';
 }
 
 const heroMeta = document.querySelector('.hero-meta');
